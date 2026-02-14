@@ -1,0 +1,181 @@
+ /* Custom CSS for hamburger menu */
+        #menu-toggle {
+            display: none;
+        }
+
+        /* Hamburger icon */
+        .hamburger {
+            cursor: pointer;
+            width: 30px;
+            height: 24px;
+            position: relative;
+            background: none;
+            border: none;
+            z-index: 1000;
+        }
+
+        .hamburger span {
+            display: block;
+            position: absolute;
+            height: 3px;
+            width: 100%;
+            background: #BBBBCB;
+            border-radius: 3px;
+            opacity: 1;
+            left: 0;
+            transform: rotate(0deg);
+            transition: all 0.3s ease;
+        }
+
+        .hamburger span:nth-child(1) {
+            top: 0px;
+        }
+
+        .hamburger span:nth-child(2) {
+            top: 8px;
+        }
+
+        .hamburger span:nth-child(3) {
+            top: 16px;
+        }
+
+        /* Transform hamburger to X when checked */
+        #menu-toggle:checked + .hamburger span:nth-child(1) {
+            transform: rotate(45deg);
+            top: 8px;
+            background: #BBBBCB;
+        }
+
+        #menu-toggle:checked + .hamburger span:nth-child(2) {
+            opacity: 0;
+        }
+
+        #menu-toggle:checked + .hamburger span:nth-child(3) {
+            transform: rotate(-45deg);
+            top: 8px;
+            background: #BBBBCB;
+        }
+
+         /* Mobile menu - slides from RIGHT */
+    .mobile-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        height: 100vh;
+        width: 75%;
+        max-width: 300px;
+        background: #1C1E53;
+        transition: all 0.3s ease-in-out;
+        z-index: 999;
+        box-shadow: -4px 0 8px rgba(0, 0, 0, 0.1);
+        padding-top: 80px;
+        text-align: right;
+        direction: rtl;
+    }
+
+    #menu-toggle:checked ~ .mobile-menu {
+        right: 0;
+    }
+
+    /* Mobile menu links - RIGHT ALIGNED */
+    .mobile-menu a {
+        display: block;
+        padding: 12px 20px;
+        color: #BBBBCB;
+        text-decoration: none;
+        font-family: 'Poppins', sans-serif;
+        font-size: 16px;
+        transition: all 0.3s ease;
+        border-bottom: 1px solid rgba(187, 187, 203, 0.1);
+        text-align: right;
+        direction: rtl;
+    }
+
+    .mobile-menu a:hover {
+        color: white;
+        background: rgba(255, 255, 255, 0.05);
+    }
+
+    .mobile-menu a:first-child {
+        border-top: 1px solid rgba(187, 187, 203, 0.1);
+    }
+        /* Overlay when menu is open */
+        .menu-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease-in-out;
+            z-index: 998;
+        }
+
+        #menu-toggle:checked ~ .menu-overlay {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Close button - only one X */
+        .close-button {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .close-button svg {
+            width: 24px;
+            height: 24px;
+            fill: #BBBBCB;
+            transition: fill 0.3s ease;
+        }
+
+        .close-button:hover svg {
+            fill: white;
+        }
+
+        /* Mobile menu links */
+        .mobile-menu a {
+            display: block;
+            padding: 12px 20px;
+            color: #BBBBCB;
+            text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            border-bottom: 1px solid rgba(187, 187, 203, 0.1);
+        }
+
+        .mobile-menu a:hover {
+            color: white;
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .mobile-menu a:first-child {
+            border-top: 1px solid rgba(187, 187, 203, 0.1);
+        }
+
+        /* Responsive adjustments */
+        @media (min-width: 1024px) {
+            .hamburger, .mobile-menu, .menu-overlay {
+                display: none;
+            }
+        }
+
+        @media (max-width: 1023px) {
+            .desktop-menu {
+                display: none;
+            }
+            
+            .desktop-contact {
+                display: none;
+            }
+        }

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./public/css/main.css">
+    <link rel="stylesheet" href="./public/css/menu.css">
+</head>
+<body>
+    <!-- start wrapper -->
+    <div class="wrapper w-[100%] m-0 p-0 box-border	">
+      <!-- start header -->
+        <header class="w-full h-[92px] bg-[#1C1E53] flex flex-row xs:sticky xs:top-0 xs:z-[1000] sm:flex sm:flex-row md:flex md:flex-row lg:flex lg:flex-row lg:items-center lg:justify-between xl:flex xl:flex-row xl:items-center xl:justify-between xxl:flex xxl:flex-row xxl:items-center xxl:justify-between px-[20px]">
+        <!-- logo start -->
+        <div class="logo w-2/5 xs:pl-4 sm:w-1/5 flex flex-row items-center justify-start mr-auto">
+            <img src="./public/img/logo/Logo.png" alt="Logo" class="xs:w-[80px] xs:h-[16px] sm:w-[100px] sm:h-[20px] sm:ml-[10px] md:w-[100px] md:h-[20px] md:ml-[10px] lg:w-[122px] lg:h-[24.71px] lg:ml-[10px] xl:w-[122px] xl:h-[24.71px] xl:ml-[10px] xxl:w-[122px] xxl:h-[24.71px] xxl:ml-[50px]">
+        </div>
+        <!-- logo end -->
+
+        <!-- Hamburger Menu Toggle for mobile -->
+        <input type="checkbox" id="menu-toggle" class="hidden">
+        <label for="menu-toggle" class="hamburger xs:flex sm:flex md:flex lg:hidden xl:hidden xxl:hidden ml-auto items-center my-auto">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <!-- menu start (desktop) -->
+        <div class="desktop-menu menu flex flex-row items-center justify-end xs:gap-1 xs:mr-2 sm:gap-2 sm:mr-[10px] md:gap-2 md:mr-[10px] xs:w-[80%] sm:w-[80%] md:w-[80%] lg:w-[80%] lg:gap-[10px] lg:mr-[10px] xl:w-[80%] xl:gap-[10px] xl:mr-[10px] xxl:w-[80%] xxl:gap-[10px] xxl:mr-[10px]">
+            <a href="./index.html" class="w-fit text-[#BBBBCB] xs:text-[10px] xs:leading-6 sm:text-[14px] sm:leading-7 md:text-[14px] md:leading-7 lg:text-[16px] lg:leading-7 xl:text-[16px] xl:leading-7 xxl:text-[16px] xxl:leading-7 no-underline transition duration-500 hover:text-white font-[poppins]">Home</a>
+            <a href="./privacy.html" class="w-fit text-white xs:text-[10px] xs:leading-6 sm:text-[14px] sm:leading-7 md:text-[14px] md:leading-7 lg:text-[16px] lg:leading-7 xl:text-[16px] xl:leading-7 xxl:text-[16px] xxl:leading-7 no-underline transition duration-500 hover:text-white font-[poppins]">About us</a>
+            <a href="" class="w-fit text-[#BBBBCB] xs:text-[10px] xs:leading-6 sm:text-[14px] sm:leading-7 md:text-[14px] md:leading-7 lg:text-[16px] lg:leading-7 xl:text-[16px] xl:leading-7 xxl:text-[16px] xxl:leading-7 no-underline transition duration-500 hover:text-white font-[poppins]">Features</a>
+            <a href="" class="w-fit text-[#BBBBCB] xs:text-[10px] xs:leading-6 sm:text-[14px] sm:leading-7 md:text-[14px] md:leading-7 lg:text-[16px] lg:leading-7 xl:text-[16px] xl:leading-7 xxl:text-[16px] xxl:leading-7 no-underline transition duration-500 hover:text-white font-[poppins]">Pricing</a>
+            <a href="" class="w-fit text-[#BBBBCB] xs:text-[10px] xs:leading-6 sm:text-[14px] sm:leading-7 md:text-[14px] md:leading-7 lg:text-[16px] lg:leading-7 xl:text-[16px] xl:leading-7 xxl:text-[16px] xxl:leading-7 no-underline transition duration-500 hover:text-white font-[poppins]">FAQ</a>
+            <a href="./blog.html" class="w-fit text-[#BBBBCB] xs:text-[10px] xs:leading-6 sm:text-[14px] sm:leading-7 md:text-[14px] md:leading-7 lg:text-[16px] lg:leading-7 xl:text-[16px] xl:leading-7 xxl:text-[16px] xxl:leading-7 no-underline transition duration-500 hover:text-white font-[poppins]">Blog</a>
+        </div>
+        <!-- menu end -->
+
+        <!-- contact button (desktop) -->
+        <a class="desktop-contact contact xs:hidden sm:hidden md:hidden lg:flex lg:ml-[10px] lg:w-[150px] lg:h-[50px] lg:items-center lg:justify-center lg:text-[#BBBBCB] lg:no-underline lg:border-2 lg:border-[#BBBBCB] lg:rounded-[41px] lg:text-[16px] lg:leading-7 lg:mr-[10px] lg:transition lg:duration-500 hover:text-white hover:border-white xl:flex xl:ml-[10px] xl:w-[150px] xl:h-[50px] xl:items-center xl:justify-center xl:text-[#BBBBCB] xl:no-underline xl:border-2 xl:border-[#BBBBCB] xl:rounded-[41px] xl:text-[16px] xl:leading-7 xl:mr-[10px] xl:transition xl:duration-500 hover:text-white hover:border-white xxl:flex xxl:ml-[10px] xxl:w-[150px] xxl:h-[50px] xxl:items-center xxl:justify-center xxl:text-[#BBBBCB] xxl:no-underline xxl:border-2 xxl:border-[#BBBBCB] xxl:rounded-[41px] xxl:text-[16px] xxl:leading-7 xxl:mr-[10px] xxl:transition xxl:duration-500 hover:text-white hover:border-white font-[poppins]" href="./contact.html">contact us</a>
+
+        <!-- Mobile Menu -->
+        <nav class="mobile-menu">
+    <a href="./index.html" class="text-white">Home</a>
+    <a href="./privacy.html">About us</a>
+    <a href="">Features</a>
+    <a href="">Pricing</a>
+    <a href="">FAQ</a>
+    <a href="./blog.html">Blog</a>
+</nav>
+
+        <!-- Overlay for clicking outside to close -->
+        <label for="menu-toggle" class="menu-overlay"></label>
+    </header>
+    <!-- end header -->
+
+    <!-- start nav (your existing contact icon) -->
+    <nav class="w-[100%]">
+        <!-- start contact us icon -->
+        <div class="contact2 xs:flex xs:w-[36px] xs:h-[36px] xs:p-1 xs:items-center xs:justify-center xs:bg-[#1C1E53] xs:rounded-full xs:cursor-pointer xs:bottom-4 xs:left-4 xs:fixed xs:z-[1000] sm:flex sm:w-[40px] sm:h-[40px] sm:p-[5px] sm:items-center sm:justify-center sm:bg-[#1C1E53] sm:rounded-full sm:cursor-pointer sm:bottom-6 sm:left-6 sm:fixed sm:z-[1000] md:flex md:w-[40px] md:h-[40px] md:p-[5px] md:items-center md:justify-center md:bg-[#1C1E53] md:rounded-full md:cursor-pointer md:bottom-6 md:left-6 md:fixed md:z-[1000] lg:hidden xl:hidden xxl:hidden">
+            <a href="./contact.html">
+                <svg fill="#BBBBCB" version="1.1" id="XMLID_276_" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 24 24" xml:space="preserve" class="xs:w-[18px] xs:h-[18px] xs:transition xs:duration-500 hover:fill-white sm:w-[20px] sm:h-[20px] sm:transition sm:duration-500 hover:fill-white md:w-[20px] md:h-[20px] md:transition md:duration-500 hover:fill-white">
+                    <g id="contact-us">
+                        <g>
+                            <path d="M4,24v-5H0V0h23v19h-9.3L4,24z M2,17h4v3.7l7.3-3.7H21V2H2V17z"/>
+                        </g>
+                        <g>
+                            <rect x="5" y="8" width="3" height="3"/>
+                        </g>
+                        <g>
+                            <rect x="10" y="8" width="3" height="3"/>
+                        </g>
+                        <g>
+                            <rect x="15" y="8" width="3" height="3"/>
+                        </g>
+                    </g>
+                </svg>
+            </a>
+        </div>
+        <!-- end contact us icon -->
+            <!-- start heading -->
+            <div class="heading flex flex-col items-center gap-[10px]">
+                <h1 class="font-[poppins] font-semibold xs:text-[30px] md:text-[48px] text-[#282938] leading-16 tracking-[0%]">Privacy Policy</h1>
+                <p class="font-[poppins] font-normal xs:text-[12px] md:text-[16px] leading-7 tracking-[0%] text-center text-[#282938] xs:w-[70%] lg:w-[35%] text-wrap">When you’re ready to go beyond prototyping in Figma, Webflow’s ready to help you bring your </p>
+            </div>
+            <!-- end heading -->
+             <!-- start title -->
+              <div class="title xs:w-[80%] md:w-[65%] xl:w-[55%]  flex flex-col gap-[20px] items-start mx-auto mt-[100px] ">
+                <h1 class="font-[poppins] font-semibold xs:text-[20px] md:text-[38px] leading-[56px] tracking-[0%] text-[#282938]">Lorem ipsum dolor.</h1>
+                <p class="font-[poppins] font-normal xs:text-[12px] md:text-[16px] leading-7 tracking-[0%] opacity-70 text-[#282938]">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. <span class="font-[poppins] font-normal xs:text-[12px] md:text-[16px] leading-7 tracking-[0%] text-[#2405F2]">Excepteur sint occaecat </span>cupidatat non proident.</p>
+                <p class="font-[poppins] font-normal xs:text-[12px] md:text-[16px] leading-7 tracking-[0%] opacity-70 text-[#282938]">Sunt in culpa qui officia deserunt mollit anim id est laborum. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <h1 class="font-[poppins] font-semibold xs:text-[20px] md:text-[38px]  leading-[56px] tracking-[0%] text-[#282938]">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h1>
+                <p class="font-[poppins] font-normal xs:text-[12px] md:text-[16px] leading-7 tracking-[0%] opacity-70 text-[#282938]">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident. Dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+                <p  class="flex flex-row items-center">
+                    <span class="mr-[5px] w-[4.99px] h-[5px] font-extrabold opacity-100">
+<svg width="5" height="5" viewBox="0 0 5 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="2.49406" cy="2.5" rx="2.49406" ry="2.5" fill="#282938"/>
+</svg>
+</span><span class="font-[poppins] font-normal xs:text-[10px] md:text-[16px] leading-7 tracking-[0%] opacity-70 text-[#282938] ">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.</span></p>
+<p  class="flex flex-row items-center">
+                    <span class="mr-[5px] w-[4.99px] h-[5px] font-extrabold opacity-100">
+<svg width="5" height="5" viewBox="0 0 5 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="2.49406" cy="2.5" rx="2.49406" ry="2.5" fill="#282938"/>
+</svg>
+</span><span class="font-[poppins] font-normal xs:text-[10px] md:text-[16px] leading-7 tracking-[0%] opacity-70 text-[#282938] ">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.</span></p>
+<p  class="flex flex-row items-center">
+                    <span class="mr-[5px] w-[4.99px] h-[5px] font-extrabold opacity-100">
+<svg width="5" height="5" viewBox="0 0 5 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="2.49406" cy="2.5" rx="2.49406" ry="2.5" fill="#282938"/>
+</svg>
+</span><span class="font-[poppins] font-normal xs:text-[10px] md:text-[16px] leading-7 tracking-[0%] opacity-70 text-[#282938]">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.</span></p>
+<p class="font-[poppins] font-normal xs:text-[12px] md:text-[16px] leading-7 tracking-[0%] opacity-70 text-[#282938]">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi.</p>
+
+
+              </div>
+             <!-- end title -->
+         </nav>
+         <!-- end nav -->
+
+
+        <!-- start footer -->
+<footer class="w-full ">
+  <!-- start top -->
+  <div class="top w-full bg-blue-950 px-0 flex flex-row gap-24 md:gap-16 sm:gap-8 xs:gap-4 xs:pt-[50px] lg:h-[397px]">
+    <!-- footer left start -->
+    <div class="left w-[48%] flex flex-col items-center justify-center gap-5">
+      <!-- start top of left footer -->
+      <div class="top2 w-[75%] flex flex-col gap-3 lg:mt-[100px] xs:mt-0">
+        <img src="./public/img/logo/Logo.png" alt="" class="md:w-40 xs:w-20">
+        <p class="xs:w-full xxl:w-[70%] lg:w-[90%] opacity-80 font-[poppins] font-medium md:text-base leading-7 text-white text-[16px] text-wrap xs:truncate lg:whitespace-normal xs:text-[10px]">We are always open to discuss your project and improve your online presence.</p>
+      </div>
+      <!-- end top of left footer -->
+      <!-- start bottom -->
+      <div class="bottom w-fit bg-[#FCD980] ml-auto flex flex-row p-[30px 20px] xs:p-4 gap-[40px] mt-auto">
+        <div class="email text-gray-900 font-[poppins]">
+          <p class="font-medium md:text-lg leading-8 xs:text-[10px]">Email me at</p>
+          <p class="font-normal md:text-base leading-7 xs:text-[10px]">contact@website.com</p>
+        </div>
+        <div class="phone text-gray-900 font-[poppins]">
+          <p class="font-medium md:text-lg leading-8 xs:text-[10px]">Call us</p>
+          <p class="font-normal md:text-base leading-7 text-nowrap xs:text-[10px]">0927 6277 28525</p>
+        </div>
+      </div>
+      <!-- end bottom -->
+    </div>
+    <!-- end left -->
+    <!-- start right -->
+    <div class="right w-[42%] flex flex-col sm:my-auto md:gap-[10px] xs:gap-0 xs:mt-[-20px] ml-auto">
+      <h1 class="font-[poppins] font-semibold text-[48px] leading-[64px] text-white xl:text-[48px] md:text-[29px] xs:text-3xl w-fit xs:text-[15px]">Lets Talk!</h1>
+      <p class=" xl:w-[50%] xs:w-[80%] opacity-80 font-[poppins] font-medium md:text-base leading-7 text-white text-[16px] text-wrap xs:truncate lg:whitespace-normal xs:text-[10px]">We are always open to discuss your project, improve your online presence and help with your UX/UI design challenges.</p>
+      <!-- start socials -->
+      <div class="socials flex flex-row items-center gap-5 py-2.5 w-fit">
+        <a href="" class="w-4 h-4 transition-all duration-400 hover:opacity-80">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_1957_389)">
+              <path d="M16 8C16 3.58172 12.4183 0 8 0C3.58172 0 0 3.58172 0 8C0 11.993 2.92547 15.3027 6.75 15.9028V10.3125H4.71875V8H6.75V6.2375C6.75 4.2325 7.94438 3.125 9.77172 3.125C10.6467 3.125 11.5625 3.28125 11.5625 3.28125V5.25H10.5538C9.56 5.25 9.25 5.86672 9.25 6.5V8H11.4688L11.1141 10.3125H9.25V15.9028C13.0745 15.3027 16 11.993 16 8Z" fill="white"/>
+            </g>
+            <defs>
+              <clipPath id="clip0_1957_389">
+                <rect width="16" height="16" fill="white"/>
+              </clipPath>
+            </defs>
+          </svg>
+        </a>
+        <a href="" class="w-4 h-4 transition-all duration-400 hover:opacity-80">
+          <svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_1957_391)">
+              <path d="M5.69945 14.5005C11.7357 14.5005 15.0382 9.49829 15.0382 5.16173C15.0382 5.0211 15.0351 4.87735 15.0288 4.73673C15.6713 4.27213 16.2257 3.69666 16.666 3.03735C16.0677 3.30356 15.4324 3.47741 14.782 3.55298C15.4669 3.14243 15.9797 2.49747 16.2254 1.73767C15.5811 2.11953 14.8764 2.3889 14.1416 2.53423C13.6466 2.0082 12.992 1.6599 12.2791 1.54319C11.5663 1.42648 10.8348 1.54786 10.1978 1.88855C9.56088 2.22925 9.05388 2.77029 8.75525 3.42803C8.45661 4.08577 8.38297 4.82357 8.5457 5.52735C7.24101 5.46188 5.96464 5.12296 4.79934 4.53255C3.63403 3.94215 2.60581 3.11345 1.78133 2.10017C1.36228 2.82265 1.23405 3.67759 1.4227 4.49122C1.61135 5.30485 2.10272 6.01612 2.79695 6.48048C2.27577 6.46393 1.766 6.32361 1.30977 6.0711V6.11173C1.3093 6.86992 1.57141 7.60488 2.05156 8.19167C2.5317 8.77846 3.20023 9.18086 3.94352 9.33048C3.46072 9.46257 2.954 9.48182 2.46258 9.38673C2.67232 10.0388 3.0804 10.6091 3.62986 11.018C4.17933 11.427 4.84276 11.6542 5.52758 11.668C4.36497 12.5812 2.9288 13.0766 1.45039 13.0742C1.18821 13.0738 0.926282 13.0578 0.666016 13.0261C2.16792 13.9897 3.91504 14.5014 5.69945 14.5005Z" fill="white"/>
+            </g>
+            <defs>
+              <clipPath id="clip0_1957_391">
+                <rect width="16" height="16" fill="white" transform="translate(0.666016)"/>
+              </clipPath>
+            </defs>
+          </svg>
+        </a>
+        <a href="" class="w-4 h-4 transition-all duration-400 hover:opacity-80">
+          <svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_1957_393)">
+              <path d="M8.33399 1.44062C10.4715 1.44062 10.7246 1.45 11.5652 1.4875C12.3465 1.52187 12.7684 1.65313 13.0496 1.7625C13.4215 1.90625 13.6902 2.08125 13.9684 2.35938C14.2496 2.64062 14.4215 2.90625 14.5652 3.27813C14.6746 3.55938 14.8059 3.98438 14.8402 4.7625C14.8777 5.60625 14.8871 5.85938 14.8871 7.99375C14.8871 10.1313 14.8777 10.3844 14.8402 11.225C14.8059 12.0063 14.6746 12.4281 14.5652 12.7094C14.4215 13.0813 14.2465 13.35 13.9684 13.6281C13.6871 13.9094 13.4215 14.0813 13.0496 14.225C12.7684 14.3344 12.3434 14.4656 11.5652 14.5C10.7215 14.5375 10.4684 14.5469 8.33399 14.5469C6.19649 14.5469 5.94336 14.5375 5.10274 14.5C4.32148 14.4656 3.89961 14.3344 3.61836 14.225C3.24648 14.0813 2.97773 13.9063 2.69961 13.6281C2.41836 13.3469 2.24648 13.0813 2.10273 12.7094C1.99336 12.4281 1.86211 12.0031 1.82773 11.225C1.79023 10.3813 1.78086 10.1281 1.78086 7.99375C1.78086 5.85625 1.79023 5.60313 1.82773 4.7625C1.86211 3.98125 1.99336 3.55938 2.10273 3.27813C2.24648 2.90625 2.42148 2.6375 2.69961 2.35938C2.98086 2.07812 3.24648 1.90625 3.61836 1.7625C3.89961 1.65313 4.32461 1.52187 5.10274 1.4875C5.94336 1.45 6.19649 1.44062 8.33399 1.44062ZM8.33399 0C6.16211 0 5.89023 0.009375 5.03711 0.046875C4.18711 0.084375 3.60273 0.221875 3.09648 0.41875C2.56836 0.625 2.12148 0.896875 1.67773 1.34375C1.23086 1.7875 0.958984 2.23438 0.752734 2.75938C0.555859 3.26875 0.418359 3.85 0.380859 4.7C0.343359 5.55625 0.333984 5.82812 0.333984 8C0.333984 10.1719 0.343359 10.4438 0.380859 11.2969C0.418359 12.1469 0.555859 12.7313 0.752734 13.2375C0.958984 13.7656 1.23086 14.2125 1.67773 14.6562C2.12148 15.1 2.56836 15.375 3.09336 15.5781C3.60273 15.775 4.18398 15.9125 5.03398 15.95C5.88711 15.9875 6.15898 15.9969 8.33086 15.9969C10.5027 15.9969 10.7746 15.9875 11.6277 15.95C12.4777 15.9125 13.0621 15.775 13.5684 15.5781C14.0934 15.375 14.5402 15.1 14.984 14.6562C15.4277 14.2125 15.7027 13.7656 15.9059 13.2406C16.1027 12.7313 16.2402 12.15 16.2777 11.3C16.3152 10.4469 16.3246 10.175 16.3246 8.00313C16.3246 5.83125 16.3152 5.55938 16.2777 4.70625C16.2402 3.85625 16.1027 3.27188 15.9059 2.76562C15.709 2.23438 15.4371 1.7875 14.9902 1.34375C14.5465 0.9 14.0996 0.625 13.5746 0.421875C13.0652 0.225 12.484 0.0875 11.634 0.05C10.7777 0.009375 10.5059 0 8.33399 0Z" fill="white"/>
+              <path d="M8.33398 3.89062C6.06523 3.89062 4.22461 5.73125 4.22461 8C4.22461 10.2688 6.06523 12.1094 8.33398 12.1094C10.6027 12.1094 12.4434 10.2688 12.4434 8C12.4434 5.73125 10.6027 3.89062 8.33398 3.89062ZM8.33398 10.6656C6.86211 10.6656 5.66836 9.47188 5.66836 8C5.66836 6.52813 6.86211 5.33437 8.33398 5.33437C9.80586 5.33437 10.9996 6.52813 10.9996 8C10.9996 9.47188 9.80586 10.6656 8.33398 10.6656Z" fill="white"/>
+              <path d="M13.5652 3.72891C13.5652 4.26016 13.134 4.68828 12.6059 4.68828C12.0746 4.68828 11.6465 4.25703 11.6465 3.72891C11.6465 3.19766 12.0777 2.76953 12.6059 2.76953C13.134 2.76953 13.5652 3.20078 13.5652 3.72891Z" fill="white"/>
+            </g>
+            <defs>
+              <clipPath id="clip0_1957_393">
+                <rect width="16" height="16" fill="white" transform="translate(0.333984)"/>
+              </clipPath>
+            </defs>
+          </svg>
+        </a>
+        <a href="" class="w-4 h-4 transition-all duration-400 hover:opacity-80">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14.8156 0H1.18125C0.528125 0 0 0.515625 0 1.15313V14.8438C0 15.4813 0.528125 16 1.18125 16H14.8156C15.4688 16 16 15.4813 16 14.8469V1.15313C16 0.515625 15.4688 0 14.8156 0ZM4.74687 13.6344H2.37188V5.99687H4.74687V13.6344ZM3.55938 4.95625C2.79688 4.95625 2.18125 4.34062 2.18125 3.58125C2.18125 2.82188 2.79688 2.20625 3.55938 2.20625C4.31875 2.20625 4.93437 2.82188 4.93437 3.58125C4.93437 4.3375 4.31875 4.95625 3.55938 4.95625ZM13.6344 13.6344H11.2625V9.92188C11.2625 9.0375 11.2469 7.89687 10.0281 7.89687C8.79375 7.89687 8.60625 8.8625 8.60625 9.85938V13.6344H6.2375V5.99687H8.5125V7.04063H8.54375C8.85938 6.44063 9.63438 5.80625 10.7875 5.80625C13.1906 5.80625 13.6344 7.3875 13.6344 9.44375V13.6344Z" fill="white"/>
+          </svg>
+        </a>
+      </div>
+      <!-- end socials -->
+    </div>
+  </div>
+  <div class="bottom w-full bg-white py-4 px-32 flex flex-row items-center text-gray-900 md:px-16 sm:px-8 xs:px-0">
+    <p class="w-fit font-[poppins] font-medium md:text-base leading-7 xs:text-[10px] text-nowrap">Copyright 2022, Finsweet.com</p>
+    <div class="menu w-fit ml-auto flex flex-row justify-end px-5 gap-5 xs:gap-2">
+      <a href="./index.html" class="w-fit no-underline font-[poppins] font-medium md:text-base leading-7 transition-all duration-500 hover:scale-110 xs:text-[10px]">Home</a>
+      <a href="./privacy.html" class="w-fit no-underline font-[poppins] md:font-medium md:text-base leading-7 transition-all duration-500 hover:scale-110 xs:text-[10px] text-nowrap">About us</a>
+      <a href="" class="w-fit no-underline font-[poppins] md:font-medium md:text-base leading-7 transition-all duration-500 hover:scale-110 xs:text-[10px]">Features</a>
+      <a href="" class="w-fit no-underline font-[poppins] md:font-medium md:text-base leading-7 transition-all duration-500 hover:scale-110 xs:text-[10px]">Pricing</a>
+      <a href="" class="w-fit no-underline font-[poppins] md:font-medium md:text-base leading-7 transition-all duration-500 hover:scale-110 xs:text-[10px]">FAQ</a>
+      <a href="./blog.html" class="w-fit no-underline font-[poppins] md:font-medium md:text-base leading-7 transition-all duration-500 hover:scale-110 xs:text-[10px]">Blog</a>
+    </div>
+  </div>
+</footer>
+<!-- end footer -->
+    </div>
+    <!-- end wrapper -->
+     <script>
+        // Simple JavaScript to handle menu close on link click
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.getElementById('menu-toggle');
+            const menuLinks = document.querySelectorAll('.mobile-menu a');
+            
+            menuLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    menuToggle.checked = false;
+                });
+            });
+        });
+    </script>
+</body>
+</html>
